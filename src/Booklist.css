@@ -1,0 +1,33 @@
+.container {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.book-list {
+    margin: 20px auto;
+    width: 100%;
+    display: flex;
+    gap: 12px;
+    border: 1px solid red;
+    justify-content: center;
+    padding: 12px;
+}
+
+.book-card {
+    border: 1px solid #ccc;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #f8f8f8;
+    transition: 0.3s;
+    color: black;
+    min-width: 230px;
+    height: 200px;
+}
+.book-card.read {
+    background-color: #d0ffd0;
+    text-decoration: line-through;
+    opacity: 0.8;
+}
